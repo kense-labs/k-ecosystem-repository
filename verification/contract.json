@@ -1,0 +1,8 @@
+{
+  "scope": "仓库元数据单调同步器，绑定仓库 ID 并强制提交修订序号严格递增，拒绝跨库串写或旧元数据覆盖。",
+  "domain": "仓库 ID 匹配、修订序号推进与回退共 16 组仓库元数据同步验证。",
+  "mutant": [
+    "    if rev_seq <= meta.rev_seq {",
+    "    if rev_seq < meta.rev_seq {"
+  ]
+}
