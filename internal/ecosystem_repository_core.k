@@ -1,4 +1,4 @@
-namespace core;
+namespace ecosystem_repository_core;
 
 import std;
 
