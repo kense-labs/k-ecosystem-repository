@@ -1,6 +1,6 @@
 # k-ecosystem-repository
 
-K1982 · 仓库元数据同步 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1982 · 仓库元数据同步 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 仓库元数据单调同步器，绑定仓库 ID 并强制提交修订序号严格递增，拒绝跨库串写或旧元数据覆盖。
 
@@ -11,7 +11,7 @@ K1982 · 仓库元数据同步 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ecosystem_repository;`：
 
 ```sh
-k add kense-labs/k-ecosystem-repository --version "^0.1.0"
+k add kense-labs/k-ecosystem-repository --version "^0.1.1"
 k lock
 k audit
 ```
