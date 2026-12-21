@@ -16,13 +16,13 @@ struct SyncResult {
     verified: bool = false,
 }
 
-fn repository_diagnostic(rc: i64) -> const u8[:] {
+inline fn repository_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "repository_id_mismatch"; }
     return "stale_or_duplicate_repo_revision";
 }
 
-fn sync_metadata(meta: RepoMeta&, repo_id: i64, rev_seq: i64, verified: bool) -> SyncResult {
+inline fn sync_metadata(meta: RepoMeta&, repo_id: i64, rev_seq: i64, verified: bool) -> SyncResult {
     if repo_id != meta.repo_id || !ecosystem_repository_core::valid_rev(rev_seq) {
         return SyncResult { ok: false, rc: 1, rev_seq: meta.rev_seq, verified: meta.verified };
     }
